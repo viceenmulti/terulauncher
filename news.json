@@ -1,0 +1,60 @@
+{
+  "news": [
+    {
+      "version": "0.8.4",
+      "title": "Teru Launcher 0.8.4",
+      "date": "28 de noviembre de 2026",
+      "headline": "Actualización automática, noticias en línea y aviso de mods incompatibles.",
+      "text": "Desde esta versión el launcher puede actualizarse solo: cuando hay una nueva, pulsás «Actualizar ahora» y se descarga, se instala y vuelve a abrirse. Las noticias ahora se leen de GitHub, así pueden publicarse sin sacar una versión. Y antes de jugar revisa la carpeta de mods del perfil y te avisa si alguno parece hecho para otra versión de Minecraft o para otro loader."
+    },
+    {
+      "version": "0.8.3",
+      "title": "Teru Launcher 0.8.3",
+      "date": "28 de noviembre de 2026",
+      "headline": "Avisos de versión nueva e ícono renovado.",
+      "text": "El launcher ahora revisa al abrir si hay una versión más nueva en GitHub y, si la hay, te lo avisa acá arriba con sus notas. Además estrena un ícono cuadrado con varios tamaños, para que se vea nítido en la barra de tareas y en el escritorio."
+    },
+    {
+      "version": "0.8.2",
+      "title": "Teru Launcher 0.8.2",
+      "date": "28 de noviembre de 2026",
+      "headline": "Fondo personalizable y Novedades como inicio.",
+      "text": "El launcher ahora abre siempre en Novedades y la sección activa se resalta en la barra superior. Estrena un fondo del End con desenfoque y paneles translúcidos; podés cambiarlo por tu propia imagen, quitarlo o ajustar la capa oscura desde Configuración → Fondo."
+    },
+    {
+      "version": "0.8.1",
+      "title": "Teru Launcher 0.8.1",
+      "date": "26 de noviembre de 2026",
+      "headline": "Corrección al jugar versiones antiguas.",
+      "text": "Se arregló el error «Falta una biblioteca de Minecraft o Fabric» (jinput-platform) que impedía iniciar versiones hasta la 1.15. Además, el registro del juego ahora muestra bien los acentos y se archiva solo cuando crece demasiado."
+    },
+    {
+      "version": "0.8.0",
+      "title": "Teru Launcher 0.8.0",
+      "date": "25 de noviembre de 2026",
+      "headline": "Nueva identidad y selector de versiones renovado.",
+      "text": "El selector de la barra inferior distingue exactamente lo que ya tenés instalado (Vanilla, Fabric o Forge), con búsqueda y filtro de Release/Snapshots, y funciona sin conexión. Se corrigió el inicio de Forge (1.17 en adelante y 1.12.2), se muestra el progreso de instalación en la barra inferior y cada perfil puede usar su propio Java."
+    },
+    {
+      "version": "0.7.4",
+      "title": "Teru Launcher 0.7.4",
+      "date": "15 de noviembre de 2026",
+      "headline": "Catálogo de versiones de Minecraft.",
+      "text": "Acceso al catálogo oficial de Mojang: versiones Release y Snapshots, organizadas entre instaladas y no instaladas."
+    },
+    {
+      "version": "0.7.0",
+      "title": "Teru Launcher 0.7.0",
+      "date": "11 de noviembre de 2026",
+      "headline": "Compatibilidad con modloaders",
+      "text": "Se incorporó la instalación de Forge y Fabric sobre instalaciones Vanilla, junto con mejoras en perfiles independientes y en el inicio del juego."
+    },
+    {
+      "version": "0.6.0",
+      "title": "Teru Launcher 0.6.0",
+      "date": "",
+      "headline": "Perfiles independientes",
+      "text": "Cada perfil puede conservar su nombre de jugador, memoria asignada, versión seleccionada y directorio de datos separado."
+    }
+  ]
+}
