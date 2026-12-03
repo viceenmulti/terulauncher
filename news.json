@@ -1,6 +1,13 @@
 {
   "news": [
     {
+      "version": "0.8.5",
+      "title": "Teru Launcher 0.8.5",
+      "date": "29 de noviembre de 2026",
+      "headline": "Perfiles más completos, atajos y avisos cuando el juego falla.",
+      "text": "Ahora podés renombrar y duplicar perfiles (con o sin mundos). En Configuración hay atajos para abrir la carpeta del perfil, la de mods, los informes de fallo y el registro. Y si Minecraft se cierra con un error, el launcher te explica qué pasó, te muestra los últimos mensajes del juego y te ofrece abrir el informe."
+    },
+    {
       "version": "0.8.4",
       "title": "Teru Launcher 0.8.4",
       "date": "28 de noviembre de 2026",
