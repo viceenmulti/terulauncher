@@ -1,6 +1,13 @@
 {
   "news": [
     {
+      "version": "0.8.6",
+      "title": "Teru Launcher 0.8.6",
+      "date": "4 de diciembre de 2026",
+      "headline": "NeoForge, Quilt y entrada directa a tu servidor.",
+      "text": "El selector de Mod Loader ahora incluye NeoForge (desde Minecraft 1.20.1) y Quilt, con instalación automática. En la lista de servidores hay un botón «Jugar en este servidor» que abre Minecraft con la versión y el loader elegidos y entra directo al servidor. La revisión de mods incompatibles también entiende a NeoForge y Quilt."
+    }
+    {
       "version": "0.8.5",
       "title": "Teru Launcher 0.8.5",
       "date": "2 de diciembre de 2026",
