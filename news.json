@@ -1,6 +1,20 @@
 {
   "news": [
     {
+      "version": "0.8.8",
+      "title": "Teru Launcher 0.8.8",
+      "date": "5 de diciembre de 2026",
+      "headline": "Errores de instalación más claros y mejor soporte de Forge en versiones viejas.",
+      "text": "Fabric y Quilt solo existen desde Minecraft 1.14, así que ahora aparecen deshabilitados («desde 1.14») en versiones anteriores, en lugar de fallar con un error técnico. Los errores de red al instalar un loader se explican en castellano. Forge mejora en versiones viejas como la 1.8.9: encuentra su instalador aunque tenga un nombre distinto y reconoce los perfiles antiguos."
+    },
+    {
+      "version": "0.8.7",
+      "title": "Teru Launcher 0.8.7",
+      "date": "4 de diciembre de 2026",
+      "headline": "Editar y eliminar servidores, y estado de las noticias.",
+      "text": "Ahora podés editar el nombre, la dirección y el panel de un servidor (botón ✎ arriba o «Editar» en su tarjeta) y eliminarlo de la lista. Los servidores nuevos ya no vienen con un panel de Aternos prellenado. Además, Novedades indica si las noticias vinieron de GitHub o de la copia guardada, y por qué falló la descarga si pasó."
+    },
+    {
       "version": "0.8.6",
       "title": "Teru Launcher 0.8.6",
       "date": "4 de diciembre de 2026",
